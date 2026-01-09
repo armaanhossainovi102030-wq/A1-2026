@@ -1,4 +1,113 @@
-h1{
-    background-color: red;
+*{
+    background-color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+ .btn{
+    background-color: #469165;
+    border: none;
+    padding: 18px 35px;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+   
+}
+ nav{
+   padding: 20px;
+    width: 71%;
+    max-width: 1140px;
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+ }
+ nav .menu{
+    display: flex;
+    list-style: none;
+    gap: 51px;
+
+ }
+ nav .menu a{
+    font-size: 16px;
+    text-decoration: none;
+    color: #000000;
+ }
+ #banner{
+    margin-top: 25px;
+    background:url(../B13-A01-Knowledge-Vault/assets/hero-bg.png);
+
+      background-size:cover;
+      background-position: center;
+     
+
+ }
+ 
+ #banner .banner-content{
+    margin: 0 auto;
+    padding: 15px;
+    background-color: aquamarine;
+   text-align: center;
+      max-width: 600px;
+      z-index: 1;
+
+}
+#middle{
+    padding-top: 30px;
+}
+#middle .middle-container{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+}
+#middle .middle-container .f-card{
+    display: flex;
+    justify-content: space-between;
+   
+}
+.middle-container .f-card .card-d{
+     padding: 30px;
+    margin-right: 10px;
+    box-shadow: 0 6px 50px 0 #00000023;
+}
+#knowledge .knowledge-container{
+    display: flex;
     
+    padding: 25px;
+    gap: 150px;
+     
+}
+#knowledge .knowledge-container .para {
+    text-align: center;
+    padding-top: 200px;
+    
+}
+.knowledge-container .para ul{
+text-decoration: none;
+    list-style: none;
+}
+#third{
+    padding-top: 5px;
+   
+}
+#third .third-container{
+  
+   width: 70%;
+   max-width: 1300px;
+      background-color: #F7F6F2;
+     text-align: center;
+     margin: 0 auto;
+     padding: 131px 156px;
+}
+footer{
+    text-align: center;
+    width: 100%;
+    max-width: 1600px;
+    padding: 130px 130px;
+    background-color: #001931;
+    color: #FAFAFA;
+
 }
